@@ -1,6 +1,6 @@
 ## 2026 Open Source Highlights
 
-I am an enjoyer of software security. See some of the security vulnerabilities I have fixed this year below. My methodology for diagnosing software vulnerabilities uses a mixture of human review, formal verification using LEAN, and using Hackerbane Aegis, a security harness which I have found to be more performant than frontier alternatives such as Mythos. 
+I am an enjoyer of software security. See some of the security vulnerabilities I have fixed this year below. My methodology for diagnosing software vulnerabilities uses a mixture of human review, formal verification using [LEAN](https://lean-lang.org/), and using Hackerbane Aegis, a security harness which I have found to be more performant than frontier alternatives such as Mythos. 
 
 <p align="center">
   <a href="https://github.com/anthropics/buffa/pull/479"><img src="./assets/anthropic-dark.svg" width="49%" alt="anthropics/buffa #479"></a>
