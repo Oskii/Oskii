@@ -1,4 +1,4 @@
-## 2026 Open Source Highlights
+## Vulnerabilities I shipped fixes for in 2026
 
 I am an enjoyer of software security. See some of the security vulnerabilities I have fixed this year below. My methodology for diagnosing software vulnerabilities uses a mixture of human review, formal verification using [LEAN](https://lean-lang.org/), and using [Hackerbane Aegis](https://hackerbane.com/aegis), a security harness which I have found to be more performant than frontier alternatives such as Mythos. 
 
