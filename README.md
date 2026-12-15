@@ -24,4 +24,5 @@ I am an enjoyer of software security. See some of the security vulnerabilities I
 </p>
 <p align="center">
   <a href="https://github.com/preferencemodel/karotte/pull/96"><img src="./assets/karotte-dark.svg" width="49%" alt="preferencemodel/karotte #96"></a>
+  <a href="https://github.com/google/adk-python/pull/7034"><img src="./assets/google-dark.svg" width="49%" alt="Google ADK #7034, credited for finding and proposing a fix"></a>
 </p>
