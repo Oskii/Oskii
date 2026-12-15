@@ -8,7 +8,7 @@ I am an enjoyer of software security. See some of the security vulnerabilities I
 </p>
 <p align="center">
   <a href="https://github.com/google/adk-python/pull/7034"><img src="./assets/google-dark.svg" width="49%" alt="Google ADK #7034, credited for finding and proposing a fix"></a>
-  <a href="https://github.com/awslabs/cli-agent-orchestrator/pulls?q=is%3Apr+author%3AOskii+is%3Amerged"><img src="./assets/aws-dark.svg" width="49%" alt="awslabs/cli-agent-orchestrator #746 #747 #748"></a>
+  <a href="https://hackerbane.com/case-studies/aws-cli-agent-orchestrator"><img src="./assets/aws-dark.svg" width="49%" alt="AWS Labs CLI Agent Orchestrator security fixes · Hackerbane case study on PRs #746, #747 and #748"></a>
 </p>
 <p align="center">
   <a href="https://github.com/NVIDIA/garak/pull/2108"><img src="./assets/nvidia-dark.svg" width="49%" alt="NVIDIA/garak #2108"></a>
