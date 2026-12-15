@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 124" width="440" height="124" role="img" aria-label="Mercedes-Benz odxtools #558 · Merged fix for ISO-TP reassembly and frame validation">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#111620"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="15%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#8957e5" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8957e5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8957e5" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#a371f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8957e5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="438" height="122" rx="12" fill="url(#bg)" stroke="#21262d" stroke-width="1.2"/>
+  <rect x="1" y="1" width="438" height="122" rx="12" fill="url(#glow)"/>
+  <line x1="24" y1="1.2" x2="416" y2="1.2" stroke="url(#topline)" stroke-width="1.2"/>
+
+  <!-- Mercedes-Benz star. https://www.mercedes-benz.com/logos/mb-star-white.svg -->
+  <svg x="25.4" y="19" width="37.2" height="36" viewBox="0 0 29.35 28.35">
+    <path fill="#fff" d="M26.95,7.09c-1.24-2.15-3.03-3.94-5.19-5.19C19.61,0.65,17.16,0,14.67,0S9.74,0.65,7.59,1.9 C5.43,3.14,3.64,4.93,2.4,7.09c-1.24,2.15-1.9,4.6-1.9,7.09s0.65,4.93,1.9,7.09c1.24,2.15,3.03,3.94,5.19,5.19 c2.15,1.24,4.6,1.9,7.09,1.9s4.93-0.65,7.09-1.9c2.15-1.24,3.94-3.03,5.19-5.19c1.24-2.15,1.9-4.6,1.9-7.09 S28.19,9.24,26.95,7.09z M1.92,14.17c0-2.24,0.59-4.44,1.71-6.38C4.75,5.86,6.36,4.25,8.3,3.13c1.82-1.05,3.88-1.64,5.98-1.7 L12.65,13l-9.21,7.2C2.44,18.35,1.92,16.28,1.92,14.17z M21.05,25.22c-1.94,1.12-4.14,1.71-6.38,1.71s-4.44-0.59-6.38-1.71 c-1.82-1.05-3.36-2.54-4.46-4.33l10.84-4.38l10.84,4.38C24.41,22.68,22.88,24.17,21.05,25.22z M25.92,20.2L16.7,13L15.07,1.42 c2.1,0.07,4.15,0.65,5.98,1.7c1.94,1.12,3.55,2.73,4.67,4.67c1.12,1.94,1.71,4.14,1.71,6.38C27.43,16.28,26.91,18.35,25.92,20.2z"/>
+  </svg>
+  <text x="77" y="44.5" fill="#f0f6fc" font-family="Georgia, 'Times New Roman', serif" font-size="23" letter-spacing="-0.6">Mercedes-Benz</text>
+
+  <svg x="346" y="29" width="15" height="15" viewBox="0 0 16 16">
+    <path fill="#3fb950" d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/>
+  </svg>
+  <text x="414" y="42" text-anchor="end" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Merged</text>
+
+  <!-- Divider -->
+  <line x1="26" y1="74" x2="414" y2="74" stroke="#191f28" stroke-width="1"/>
+
+  <!-- Repo & PRs -->
+  <text x="26" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    <tspan fill="#7d8590">mercedes-benz/</tspan><tspan fill="#f0f6fc" font-weight="600">odxtools</tspan>
+  </text>
+  <text x="414" y="101" text-anchor="end" fill="#c297ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">#558</text>
+</svg>
