@@ -1,6 +1,6 @@
-## Open Source Highlights
+## 2026 Open Source Highlights
 
-I fixed a **data integrity bug** in [OpenAI Codex Security](https://github.com/openai/codex-security/pull/3778). Exporting a saved Deep Scan to CSV could silently drop a candidate ID. The cell looked unchanged, but a tool matching findings by that ID could lose the link to the original record.
+I’m a security enjoyer. My favorite part of finding a bug is getting the fix merged.
 
 <p align="center">
   <a href="https://github.com/anthropics/buffa/pull/479"><img src="./assets/anthropic-dark.svg" width="49%" alt="anthropics/buffa #479"></a>
