@@ -1,8 +1,10 @@
 ## Open Source Highlights
 
+I fixed a **data integrity bug** in [OpenAI Codex Security](https://github.com/openai/codex-security/pull/3778). Exporting a saved Deep Scan to CSV could silently drop a candidate ID. The cell looked unchanged, but a tool matching findings by that ID could lose the link to the original record.
+
 <p align="center">
   <a href="https://github.com/anthropics/buffa/pull/479"><img src="./assets/anthropic-dark.svg" width="49%" alt="anthropics/buffa #479"></a>
-  <a href="https://github.com/openai/codex-security/pull/3778"><img src="./assets/openai-dark.svg" width="49%" alt="openai/codex-security #3778 · Merged fix for missing candidate IDs in saved CSV exports"></a>
+  <a href="https://github.com/openai/codex-security/pull/3778"><img src="./assets/openai-dark.svg" width="49%" alt="OpenAI Codex Security #3778 · Merged fix for silent candidate ID loss in saved CSV exports"></a>
 </p>
 <p align="center">
   <a href="https://github.com/awslabs/cli-agent-orchestrator/pulls?q=is%3Apr+author%3AOskii+is%3Amerged"><img src="./assets/aws-dark.svg" width="49%" alt="awslabs/cli-agent-orchestrator #746 #747 #748"></a>
