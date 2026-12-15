@@ -1,6 +1,6 @@
 ## 2026 Open Source Highlights
 
-I’m a security enjoyer. My favorite part of finding a bug is getting the fix merged.
+I am an enjoyer of software security. See some of the security vulnerabilities I have fixed this year below.
 
 <p align="center">
   <a href="https://github.com/anthropics/buffa/pull/479"><img src="./assets/anthropic-dark.svg" width="49%" alt="anthropics/buffa #479"></a>
