@@ -26,3 +26,5 @@ I am an enjoyer of software security. See some of the security vulnerabilities I
   <a href="https://github.com/unicity-aos/aos-ce/pulls?q=is%3Apr+author%3AOskii+is%3Amerged"><img src="https://raw.githubusercontent.com/Oskii/Oskii/ed8b9a8b931713323b90052767fc34110b8597bf/assets/unicity-dark.png" width="49%" alt="unicity-aos/aos-ce #255 #256"></a>
   <a href="https://github.com/preferencemodel/karotte/pull/96"><img src="https://raw.githubusercontent.com/Oskii/Oskii/ed8b9a8b931713323b90052767fc34110b8597bf/assets/karotte-dark.png" width="49%" alt="preferencemodel/karotte #96"></a>
 </p>
+
+I compared the [regression tests behind four of these fixes](https://hackerbane.com/research/security-regression-tests). The write-up includes a downloadable table of test cases, expected results and merged commits for AWS Labs, OpenAI, Mercedes-Benz and vLLM.
