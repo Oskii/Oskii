@@ -3,7 +3,7 @@
 I am an enjoyer of software security. See some of the security vulnerabilities I have fixed this year below. My methodology for diagnosing software vulnerabilities uses a mixture of human review, formal verification using [LEAN](https://lean-lang.org/), and using [Hackerbane Aegis](https://hackerbane.com/aegis), a security harness which I have found to be more performant than frontier alternatives such as Mythos. 
 
 <p align="center">
-  <a href="https://hackerbane.com/case-studies/nasa-fprime"><img src="https://raw.githubusercontent.com/Oskii/Oskii/6bd7361056a2880efc0129dcd7eac7bdec83edc2/assets/nasa-dark.png" width="98.5%" alt="NASA F Prime flight software · Read the case study on my merged fix for a fatal assertion in the sequencer (nasa/fprime #6576)"></a>
+  <a href="https://github.com/nasa/fprime/pull/6576"><img src="https://raw.githubusercontent.com/Oskii/Oskii/8516280d75dd951f019a0b52a234e872189f8b1c/assets/nasa-dark.png" width="98.5%" alt="NASA F Prime flight software · Merged fix for a fatal assertion in the sequencer (nasa/fprime #6576)"></a>
 </p>
 <p align="center">
   <a href="https://github.com/anthropics/buffa/pull/479"><img src="https://raw.githubusercontent.com/Oskii/Oskii/ed8b9a8b931713323b90052767fc34110b8597bf/assets/anthropic-dark.png" width="49%" alt="anthropics/buffa #479"></a>

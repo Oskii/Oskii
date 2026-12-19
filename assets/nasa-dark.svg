@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
      viewBox="0 0 440 124" width="440" height="124" role="img"
-     aria-label="NASA F Prime flight software. Preventing a crash in the flight sequencer. Merged in nasa/fprime #6576. Read the case study.">
+     aria-label="NASA F Prime flight software. Preventing a crash in the flight sequencer. Merged in nasa/fprime #6576. View pull request.">
   <defs>
     <clipPath id="frame"><rect x="1" y="1" width="438" height="122" rx="8"/></clipPath>
     <linearGradient id="space" x2="95%" y2="60%">
@@ -84,8 +84,8 @@
     <text x="16" y="67" fill="#f3f6fe" font-size="14" font-weight="600" letter-spacing="-.26">Preventing a crash in the</text>
     <text x="16" y="84" fill="#f3f6fe" font-size="14" font-weight="600" letter-spacing="-.26">flight software sequencer</text>
     <path d="M16 94H211" stroke="#303846" stroke-width=".7"/>
-    <text x="16" y="110" fill="#c297ff" font-size="9.5" font-weight="600">Read the case study</text>
-    <path d="M111 106.5h8l-3.5-3.5m3.5 3.5-3.5 3.5" fill="none" stroke="#c297ff" stroke-width="1.1"/>
+    <text x="16" y="110" fill="#c297ff" font-size="9.5" font-weight="600">View pull request</text>
+    <path d="M101 106.5h8l-3.5-3.5m3.5 3.5-3.5 3.5" fill="none" stroke="#c297ff" stroke-width="1.1"/>
   </g>
   <g fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" font-weight="600">
     <svg x="170" y="33" width="10" height="10" viewBox="0 0 16 16">
