@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 286" width="880" height="286" role="img" aria-label="PR #585: Duplicate archive member collision detection before vs after fix">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#111620"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="12%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#8957e5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#8957e5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8957e5" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#a371f7" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#8957e5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="284" rx="14" fill="url(#bg)" stroke="#21262d" stroke-width="1.3"/>
+  <rect x="1" y="1" width="878" height="284" rx="14" fill="url(#glow)"/>
+  <line x1="28" y1="1.3" x2="852" y2="1.3" stroke="url(#topline)" stroke-width="1.3"/>
+
+  <!-- Header row -->
+  <rect x="30" y="22" width="80" height="26" rx="6" fill="#211636" stroke="#8957e5" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="70" y="39" text-anchor="middle" fill="#c297ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">PR #585</text>
+
+  <svg x="122" y="27.5" width="14" height="14" viewBox="0 0 16 16">
+    <path fill="#3fb950" d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/>
+  </svg>
+  <text x="142" y="39" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">Merged Dec 21, 2026</text>
+
+  <text x="850" y="39" text-anchor="end" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">hackerbane.com/case-studies/mercedes-benz-odxtools -&gt;</text>
+
+  <text x="30" y="73" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.2">Duplicate Archive Member Collision Detection</text>
+  <text x="850" y="73" text-anchor="end" fill="#7d8590" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">writepdxfile.py</text>
+
+  <line x1="30" y1="88" x2="850" y2="88" stroke="#1e2530" stroke-width="1"/>
+
+  <!-- Left panel: BEFORE FIX -->
+  <rect x="30" y="102" width="398" height="162" rx="10" fill="#170f14" stroke="#f85149" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="48" cy="120" r="4" fill="#f85149"/>
+  <text x="60" y="124" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">BEFORE FIX (SILENT COLLISIONS)</text>
+  <g>
+    <text x="54" y="140" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">dir1/payload.bin + dir2\payload.bin:</text>
+    <text x="54" y="157" fill="#ffa198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Writes 2 'payload.bin' entries (last wins)</text>
+    <text x="54" y="182" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">docs/index.xml alongside root catalog:</text>
+    <text x="54" y="199" fill="#ffa198" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Emits duplicate 'index.xml' into archive</text>
+  </g>
+  <rect x="46" y="232" width="366" height="22" rx="5" fill="#2c1419"/>
+  <text x="58" y="246.5" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">RESULT: Silent data loss &amp; broken catalog</text>
+
+  <!-- Center transition arrow -->
+  <circle cx="440" cy="183" r="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <path d="M435 183h10m-4-4 4 4-4 4" fill="none" stroke="#c297ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right panel: AFTER FIX -->
+  <rect x="452" y="102" width="398" height="162" rx="10" fill="#0d1914" stroke="#3fb950" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="470" cy="120" r="4" fill="#3fb950"/>
+  <text x="482" y="124" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.6">AFTER FIX (FAIL-CLOSED COLLISION CHECK)</text>
+  <g>
+    <text x="474" y="140" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">register_member() across all write sites:</text>
+    <text x="474" y="157" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Case-insensitive check (aux, ODX, templates)</text>
+    <text x="474" y="182" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Reserved root catalog protection:</text>
+    <text x="474" y="199" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">Non-catalog 'index.xml' rejected with OdxError</text>
+  </g>
+  <rect x="468" y="232" width="366" height="22" rx="5" fill="#122b1e"/>
+  <text x="480" y="246.5" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">RESULT: Fail-closed OdxError; 423/423 tests pass</text>
+</svg>

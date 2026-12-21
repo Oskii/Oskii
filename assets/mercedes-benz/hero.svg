@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="Mercedes-Benz odxtools security fixes: 3 merged PRs (#550, #558, #585) with full case study on hackerbane.com">
+  <defs>
+    <clipPath id="frame"><rect x="1" y="1" width="878" height="218" rx="14"/></clipPath>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090c12"/>
+      <stop offset="55%" stop-color="#0e131d"/>
+      <stop offset="100%" stop-color="#131926"/>
+    </linearGradient>
+    <radialGradient id="purpleGlow" cx="18%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#8957e5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8957e5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="silverHalo" cx="80%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#dcecff" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#8ab4f8" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8957e5" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#a371f7" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#79c0ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8957e5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#a371f7" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#3fb950" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect x="0" y="0" width="880" height="220" fill="url(#bg)"/>
+    <rect x="0" y="0" width="880" height="220" fill="url(#purpleGlow)"/>
+    <rect x="0" y="0" width="880" height="220" fill="url(#silverHalo)"/>
+
+    <!-- Subtle technical grid & diagnostic telemetry arcs on right -->
+    <g stroke="#21262d" stroke-width="0.8" opacity="0.55">
+      <line x1="560" y1="0" x2="560" y2="220"/>
+      <line x1="640" y1="0" x2="640" y2="220"/>
+      <line x1="720" y1="0" x2="720" y2="220"/>
+      <line x1="800" y1="0" x2="800" y2="220"/>
+      <line x1="520" y1="55" x2="880" y2="55"/>
+      <line x1="520" y1="110" x2="880" y2="110"/>
+      <line x1="520" y1="165" x2="880" y2="165"/>
+    </g>
+
+    <!-- CAN bus / diagnostic dial motif on right -->
+    <circle cx="718" cy="110" r="96" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="3 5"/>
+    <circle cx="718" cy="110" r="74" fill="none" stroke="#a371f7" stroke-opacity="0.28" stroke-width="1.2"/>
+    <circle cx="718" cy="110" r="56" fill="none" stroke="#dcecff" stroke-opacity="0.18" stroke-width="1"/>
+
+    <!-- Monumental Mercedes star watermark inside dial -->
+    <svg x="676" y="69" width="84" height="81" viewBox="0 0 29.35 28.35" opacity="0.9">
+      <path fill="#e6edf3" d="M26.95,7.09c-1.24-2.15-3.03-3.94-5.19-5.19C19.61,0.65,17.16,0,14.67,0S9.74,0.65,7.59,1.9 C5.43,3.14,3.64,4.93,2.4,7.09c-1.24,2.15-1.9,4.6-1.9,7.09s0.65,4.93,1.9,7.09c1.24,2.15,3.03,3.94,5.19,5.19 c2.15,1.24,4.6,1.9,7.09,1.9s4.93-0.65,7.09-1.9c2.15-1.24,3.94-3.03,5.19-5.19c1.24-2.15,1.9-4.6,1.9-7.09 S28.19,9.24,26.95,7.09z M1.92,14.17c0-2.24,0.59-4.44,1.71-6.38C4.75,5.86,6.36,4.25,8.3,3.13c1.82-1.05,3.88-1.64,5.98-1.7 L12.65,13l-9.21,7.2C2.44,18.35,1.92,16.28,1.92,14.17z M21.05,25.22c-1.94,1.12-4.14,1.71-6.38,1.71s-4.44-0.59-6.38-1.71 c-1.82-1.05-3.36-2.54-4.46-4.33l10.84-4.38l10.84,4.38C24.41,22.68,22.88,24.17,21.05,25.22z M25.92,20.2L16.7,13L15.07,1.42 c2.1,0.07,4.15,0.65,5.98,1.7c1.94,1.12,3.55,2.73,4.67,4.67c1.12,1.94,1.71,4.14,1.71,6.38C27.43,16.28,26.91,18.35,25.92,20.2z"/>
+    </svg>
+
+    <!-- Diagnostic waveform along bottom -->
+    <path d="M 460 186 L 520 186 L 532 164 L 544 198 L 556 174 L 568 186 L 625 186 L 635 170 L 645 194 L 656 186 L 860 186"
+          fill="none" stroke="url(#wave)" stroke-width="1.6"/>
+
+    <!-- Left typography -->
+    <text x="38" y="42" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">SECURITY CONTRIBUTIONS · AUTOMOTIVE DIAGNOSTICS</text>
+
+    <svg x="38" y="58" width="42" height="40.5" viewBox="0 0 29.35 28.35">
+      <path fill="#ffffff" d="M26.95,7.09c-1.24-2.15-3.03-3.94-5.19-5.19C19.61,0.65,17.16,0,14.67,0S9.74,0.65,7.59,1.9 C5.43,3.14,3.64,4.93,2.4,7.09c-1.24,2.15-1.9,4.6-1.9,7.09s0.65,4.93,1.9,7.09c1.24,2.15,3.03,3.94,5.19,5.19 c2.15,1.24,4.6,1.9,7.09,1.9s4.93-0.65,7.09-1.9c2.15-1.24,3.94-3.03,5.19-5.19c1.24-2.15,1.9-4.6,1.9-7.09 S28.19,9.24,26.95,7.09z M1.92,14.17c0-2.24,0.59-4.44,1.71-6.38C4.75,5.86,6.36,4.25,8.3,3.13c1.82-1.05,3.88-1.64,5.98-1.7 L12.65,13l-9.21,7.2C2.44,18.35,1.92,16.28,1.92,14.17z M21.05,25.22c-1.94,1.12-4.14,1.71-6.38,1.71s-4.44-0.59-6.38-1.71 c-1.82-1.05-3.36-2.54-4.46-4.33l10.84-4.38l10.84,4.38C24.41,22.68,22.88,24.17,21.05,25.22z M25.92,20.2L16.7,13L15.07,1.42 c2.1,0.07,4.15,0.65,5.98,1.7c1.94,1.12,3.55,2.73,4.67,4.67c1.12,1.94,1.71,4.14,1.71,6.38C27.43,16.28,26.91,18.35,25.92,20.2z"/>
+    </svg>
+    <text x="94" y="88" fill="#f0f6fc" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="-0.8">Mercedes-Benz</text>
+
+    <text x="38" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
+      <tspan fill="#7d8590">mercedes-benz/</tspan><tspan fill="#f0f6fc" font-weight="700">odxtools</tspan>
+      <tspan fill="#484f58">  |  </tspan>
+      <tspan fill="#c297ff" font-weight="600">#550 · #558 · #585</tspan>
+    </text>
+
+    <!-- Status + Case Study pills -->
+    <rect x="38" y="148" width="128" height="32" rx="8" fill="#132a1d" stroke="#2ea043" stroke-opacity="0.5" stroke-width="1"/>
+    <svg x="51" y="156.5" width="15" height="15" viewBox="0 0 16 16">
+      <path fill="#3fb950" d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/>
+    </svg>
+    <text x="74" y="168.5" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700">3 Merged</text>
+
+    <rect x="178" y="148" width="268" height="32" rx="8" fill="#1a1429" stroke="#8957e5" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="194" y="168.5" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">Case study on hackerbane.com  -&gt;</text>
+  </g>
+
+  <rect x="1" y="1" width="878" height="218" rx="14" fill="none" stroke="#21262d" stroke-width="1.4"/>
+  <line x1="28" y1="1.4" x2="852" y2="1.4" stroke="url(#topline)" stroke-width="1.4"/>
+</svg>
