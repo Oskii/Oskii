@@ -32,4 +32,4 @@ I am an enjoyer of software security. See some of the security vulnerabilities I
 
 ---
 
-**Hackerbane:** [hackerbane.com](https://hackerbane.com) · [Public Audit Reports (GitHub)](https://github.com/hackerbane-audits/public-reports) · [Web Reports Archive](https://hackerbane.com/reports) · [All 19 Case Studies](https://hackerbane.com/case-studies) · [Methodology](https://hackerbane.com/method)
+**Hackerbane:** [hackerbane.com](https://hackerbane.com) · [Public Audit Reports (GitHub)](https://github.com/hackerbane-audits/public-reports) · [Web Reports Archive](https://hackerbane.com/reports) · [Case Studies](https://hackerbane.com/case-studies) · [Methodology](https://hackerbane.com/method)
