@@ -29,3 +29,7 @@ I am an enjoyer of software security. See some of the security vulnerabilities I
   <a href="https://github.com/unicity-aos/aos-ce/pulls?q=is%3Apr+author%3AOskii+is%3Amerged"><img src="https://raw.githubusercontent.com/Oskii/Oskii/1dc76a39c4f16d6a6aca7d3104f9bbfde700129d/assets/unicity-dark.png" width="49%" alt="unicity-aos/aos-ce #255 #256"></a>
   <a href="https://github.com/preferencemodel/karotte/pull/96"><img src="https://raw.githubusercontent.com/Oskii/Oskii/1dc76a39c4f16d6a6aca7d3104f9bbfde700129d/assets/karotte-dark.png" width="49%" alt="preferencemodel/karotte #96"></a>
 </p>
+
+---
+
+**Hackerbane:** [hackerbane.com](https://hackerbane.com) · [Public Audit Reports (GitHub)](https://github.com/hackerbane-audits/public-reports) · [Web Reports Archive](https://hackerbane.com/reports) · [All 19 Case Studies](https://hackerbane.com/case-studies) · [Methodology](https://hackerbane.com/method)
